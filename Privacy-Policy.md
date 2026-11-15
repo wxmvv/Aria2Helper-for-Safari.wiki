@@ -1,44 +1,35 @@
-**Effective Date: March 6, 2025**
+# Privacy Policy — Aria2 Helper
 
-Thank you for using Aria2Helper. This Privacy Policy outlines how we collect, use, and protect your information. We are committed to safeguarding your privacy and ensuring the security of your personal data. Please read the following carefully.
+Effective date: 15 November 2026. Updated for version 2.0.
 
-## 1. Information We Collect
+Aria2 Helper is a Safari extension that connects to an aria2-compatible download engine selected by you. The developer does not operate an analytics, advertising, tracking, or download backend for this app and does not collect app usage data through such a service.
 
-We may collect the following information:
+## Information stored on your device
 
-- **Aria2 Server Name**: The name of the Aria2 server you provide.
-- **Aria2 URL**: The URL of the Aria2 server you provide.
-- **Aria2 RPC Secret**: The RPC secret key for Aria2 you provide.
-- **Cookies**: Browser cookies used to enhance your experience with the service.
+RPC host addresses, ports, secrets, connection names, download options, and extension preferences are stored in the extension's local browser storage. Secrets are not stored in a separate encrypted credential vault. The app does not sync these settings through a developer-operated cloud service.
 
-This information is only collected when you voluntarily provide it while using our service.
+## Information sent to your download engine
 
-## 2. Storage and Use of Information
+To perform the actions you request, the extension sends download URLs, selected torrent or Metalink contents, task options, and authenticated JSON-RPC requests to the engine you configure. Your RPC secret is included in requests for authentication.
 
-- **Storage Location**: All collected information is stored exclusively in your device's local storage and is not uploaded to any servers or cloud services.
-- **Purpose of Use**: This information is used solely for adding and managing Aria2 download links to ensure smooth functionality of the download feature.
-- **No Sharing**: We will not send your information to any third parties or external entities unless required by law.
+When page cookie and referer forwarding are enabled, the relevant page context is also sent to that engine as download options. Both forwarding options are currently on by default and can be turned off in Helper Settings. These values may then be sent by your engine to download servers as request headers. The engine and target websites have their own privacy practices; only configure engines and download sources you trust. Use HTTPS when connecting over an untrusted network.
 
-## 3. Data Security
+The extension reads download task information from your engine to show filenames, paths, progress, and errors. It does not send this information to a developer-operated server. You control where the engine stores downloaded files; removing the extension does not remove downloads or records held by that engine.
 
-We value the security of your data. Since all information is stored locally on your device, you are responsible for maintaining the security of your device. We recommend the following measures to protect your information:
-- Periodically clear your local storage data.
-- Avoid using this service on unsecured devices.
+## Website access and local processing
 
-## 4. Scope of Information Use
+With the website permissions you grant, the extension can inspect link clicks and page context to decide whether a download should be sent to your engine. It does not maintain a browsing-history database for the developer. Torrent file lists are parsed locally to support file selection. Browser and operating-system permissions remain under your control.
 
-Your information will not be used for any purpose other than adding and managing Aria2 download links. It will not be utilized for analytics, advertising, or any commercial purposes.
+## Third-party services
 
-## 5. Your Rights
+The app does not include advertising or analytics SDKs. Websites, engines, GitHub support pages, and Apple's platform services operate under their own policies. Information you voluntarily send in a support request is handled through the support channel you choose; do not include RPC secrets, cookies, or private download links in public issues.
 
-Since all data is stored on your local device, you have full control over it. You can manage your data at any time by:
-- Clearing local storage in your browser settings.
-- Deleting Cookies associated with this service.
+## Controls and deletion
 
-## 6. Updates to This Privacy Policy
+You can turn off automatic interception, cookie forwarding, and referer forwarding; remove configured connections; revoke Safari website permissions; or disable the extension. To remove remaining preferences, clear the extension's local data using the browser/platform's available removal controls. Records and downloads on your engine must be deleted there separately.
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Please check back periodically to stay informed of the latest version.
+## Contact and updates
 
-## 7. Contact Us
+For support, use https://github.com/wxmvv/Aria2Helper-for-Safari/issues . For private privacy questions, contact w05172075@outlook.com.
 
-If you have any questions or suggestions regarding this Privacy Policy, please contact us at [w05172075@outlook.com](mailto://w05172075@outlook.com).
+Material changes to this policy will be published on this page with an updated effective date.
